@@ -33,6 +33,7 @@
     --invalid: #FF9BA7; /* Borde del campo inválido */
   }
 }
+/*Tipografía y bases*/
 
 h1, h2, h3 {
   font-family: "Barlow Condensed", sans-serif;
@@ -41,3 +42,44 @@ h1, h2, h3 {
 html {
   font-size: 16px;
 }
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Roboto, sans-serif;
+}
+
+.editorial-italic {
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+/*Composición con flexbox y grids*/
+.flex-header {
+  /*alinear marca, navegación y menú móvil */
+}
+
+.flex-actions {
+  /*organizar botones/enlaces principales */
+}
+
+.flex-footer {
+  /*distribuir marca, aviso y enlaces del pie */
+}
+
+.grid-hero {
+  /*columna en móvil, 2 columnas en escritorio */
+}
+
+.grid-services-home {
+  /* 1 columna en móvil, 2 en intermedio, 4 en escritorio */
+}
+
+.grid-projects {
+  /*columnas adaptables para tarjetas de proyectos */
+}
+
+/*Componentes y superficies*/
+
+/*Estados y accesibilidad*/
