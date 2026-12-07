@@ -39,3 +39,34 @@
     }
 
 ## Prompt #2
+    crea estos apartados que tengo pendientes por desarrollar en mi css:
+        /*Composición con flexbox y grids*/
+
+        .flex-header {
+        /*alinear marca, navegación y menú móvil */
+        }
+
+        .flex-actions {
+        /*organizar botones/enlaces principales */
+        }
+
+        .flex-footer {
+        /*distribuir marca, aviso y enlaces del pie */
+        }
+
+        .grid-hero {
+        /*columna en móvil, 2 columnas en escritorio */
+        }
+
+        .grid-services-home {
+        /* 1 columna en móvil, 2 en intermedio, 4 en escritorio */
+        }
+
+        .grid-projects {
+        /*columnas adaptables para tarjetas de proyectos */
+        }
+
+## Prompt #3
+    Dame todo el HTML del index teniendo en cuenta que tengo el archivo contacto.html y servicios.html en la carpeta "pages", también tengo una carpeta llamada "src" con el logo en negativo y positivo en los archivos vicewave_studio_claro.svg y vicewave_studio.svg
+
+## 

@@ -56,30 +56,185 @@ body {
 }
 
 /*Composición con flexbox y grids*/
+
+/* Flexbox 1: alinear marca, navegación y menú móvil */
 .flex-header {
-  /*alinear marca, navegación y menú móvil */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-width: 0;
 }
 
+/* Flexbox 2: organizar botones/enlaces principales */
 .flex-actions {
-  /*organizar botones/enlaces principales */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.875rem;
 }
 
+/* Flexbox 3: distribuir marca, aviso y enlaces del pie */
 .flex-footer {
-  /*distribuir marca, aviso y enlaces del pie */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
 }
 
+@media (min-width: 768px) {
+  .flex-footer {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Grid 1: 1 columna en móvil, 2 columnas en escritorio */
 .grid-hero {
-  /*columna en móvil, 2 columnas en escritorio */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
 }
 
+@media (min-width: 1024px) {
+  .grid-hero {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 3rem;
+  }
+}
+
+/* Grid 2: 1 columna en móvil, 2 en intermedio, 4 en escritorio */
 .grid-services-home {
-  /* 1 columna en móvil, 2 en intermedio, 4 en escritorio */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
 }
 
+@media (min-width: 640px) {
+  .grid-services-home {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-services-home {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Grid 3: columnas adaptables para tarjetas de proyectos */
 .grid-projects {
-  /*columnas adaptables para tarjetas de proyectos */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .grid-projects {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 /*Componentes y superficies*/
+.surface-header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.surface-card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.surface-tint {
+  background-color: var(--tint);
+}
+
+.btn-primary {
+  min-height: 44px;
+  border-radius: 9999px;
+  background-color: var(--action-bg);
+  color: var(--action-text);
+}
+
+.btn-secondary {
+  min-height: 44px;
+  border-radius: 9999px;
+  border: 1px solid var(--control);
+}
+
+/* Base común de la portada de cada tarjeta de proyecto */
+.project-cover {
+  min-height: 200px;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 1. Ocean Club: degradado marino-violeta y título condensado en mayúsculas */
+.cover-ocean {
+  background:
+    repeating-radial-gradient(circle at 18% 82%, rgba(255, 255, 255, 0.08) 0 2px, transparent 2px 14px),
+    linear-gradient(135deg, #1B295B 0%, #3E3A78 55%, #5A3A6E 100%);
+  color: #FFF9F5;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-size: 2.25rem;
+  line-height: 0.98;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* 2. Bahía Bistro: sol de atardecer, franjas suaves y cursiva editorial */
+.cover-bahia {
+  background:
+    radial-gradient(circle at 80% 78%, #F69D6E 0 44px, transparent 45px),
+    repeating-linear-gradient(90deg, rgba(146, 32, 85, 0.07) 0 10px, transparent 10px 20px),
+    linear-gradient(180deg, #F6E2AE 0%, #F9EAC3 100%);
+  color: #27192C;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 2.25rem;
+  line-height: 1.05;
+}
+
+/* 3. Coast Fest: degradado magenta-vino, diagonal sutil e inclinación de cartel */
+.cover-coast {
+  background:
+    repeating-linear-gradient(-35deg, rgba(255, 255, 255, 0.06) 0 8px, transparent 8px 16px),
+    linear-gradient(135deg, #431838 0%, #7C224E 55%, #9C3458 100%);
+  color: #FFF9F5;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-size: 2.25rem;
+  line-height: 0.98;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.cover-coast > * {
+  transform: rotate(-3deg);
+}
 
 /*Estados y accesibilidad*/
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.nav-link[aria-current="page"] {
+  color: var(--accent);
+}
+
+.form-control:invalid {
+  border-color: var(--invalid);
+}
