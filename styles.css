@@ -1,0 +1,15 @@
+.root{
+    --bg #FBF3EC #150F20 Fondo de página
+    --surface #FFFAF6 #21172C Tarjetas, formulario, encabezado y pie
+    --tint #F2E6E9 #1C1427 Fondo alterno de sección
+    --text #27192C #FFF2EA Títulos y texto principal
+    --muted #604D61 #D5C4D5 Descripciones y ayuda de campos
+    --line #DECBD4 #45334D Separadores y bordes de tarjetas
+    --control #9B7C94 #917C97 Bordes de campos y acciones secundarias
+    --accent #922055 #FFABD0 Texto destacado y enlaces
+    --mint #165E59 #8AECE3 Íconos y detalles
+    --action-bg #922055 #FFABD0 Fondo del botón principal
+    --action-text #FFF9F5 #311629 Texto del botón principal
+    --focus #6D1769 #8AECE3 Indicador de foco
+    --invalid #A32044 #FF9BA7 Borde del campo inválido
+}
